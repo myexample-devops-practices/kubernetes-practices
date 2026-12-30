@@ -1,0 +1,1 @@
+Node Anti-Affinity: Tells Kubernetes which nodes a Pod should avoid running on.
